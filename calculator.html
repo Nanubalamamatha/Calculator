@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Simple Calculator</title>
+        
+        <style>
+
+            body{
+                font-family: 'Times New Roman', Times, serif;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                background-color: red;
+
+            }
+
+            #calculator{
+                background-color:white;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+            }
+
+            input[type="text"],
+            button,
+            select {
+                width: 100%;
+                padding: 10px;
+                margin: 7px 0;
+                font-size: 20px;
+            }
+
+            button{
+                background-color:yellowgreen;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }  
+             button:hover{
+                background-color: blueviolet;
+             }
+
+        </style>
+
+    </head>
+
+    <body>
+        <div id="calculator">
+            <h2>simple Calculator</h2>
+            <input type="number" id="num1" placeholder="enter first number"/>
+            <input type="number" id="num2" placeholder="enter second number"/>
+
+            <select id="operation">
+                <option value="+">add</option> <!-- option tag is used to display all arthimetic operators-->
+                <option value="-">subtract</option>
+                <option value="*">multiply</option>
+                <option value="/">divide</option>
+                
+            </select>
+
+            <button onclick="calculator()">calculate </button>
+            <h3 id="result"> Result:</h3>
+
+        </div>
+
+        <script>
+    function calculator() {
+        const num1 = parseFloat(document.getElementById("num1").value);
+        const num2 = parseFloat(document.getElementById("num2").value);
+        const operation = document.getElementById('operation').value; // ✅ FIXED
+
+        let result;
+
+        if (isNaN(num1) || isNaN(num2)) {
+            result = "Please enter valid numbers.";
+        } else {
+            switch (operation) {
+                case '+':
+                    result = num1 + num2;
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    break;
+                case '*':
+                    result = num1 * num2;
+                    break;
+                case '/':
+                    result = num2 !== 0 ? num1 / num2 : "Cannot divide by zero.";
+                    break;
+                default:
+                    result = "Invalid operation.";
+            }
+        }
+
+        document.getElementById('result').innerText = "Result: " + result;
+    }
+</script>
+    </body>
+</html>

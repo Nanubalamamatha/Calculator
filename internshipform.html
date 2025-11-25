@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My webpage</title>
+    </head>
+    <body>
+        <h3> Internship Form</h3>
+
+        <form method="post" >
+            <p> 
+             <label>Enter your Name:</label>
+            <input type="text" name="Name"/></p>
+            <p> Enter your Email:
+            <input type="email" name="Email"/></p>
+            <p> 
+            <label>Enter your Password:</label>
+            <input type="password" name="Password"/></p>
+            <p> 
+            <label>Enter your Age:</label>
+            <input type="number" name="Age"/></p>
+            <p> 
+            <label>Gender:</label><br>
+            <input type="radio" name="Gender" value="Female"/>Female
+            <input type="radio" name="Gender" value="Male"/>Male
+            </p>
+
+            <p>About Your Self</p>
+            <textarea rows="2" cols="20" name="description"></textarea>
+
+            <p>Which Programming Languages should You know?</p>
+            <input type="checkbox" name="Languages[]" value="C"/>C<br>
+            <input type="checkbox" name="Languages[]" value="Python"/>Python<br>
+            <input type="checkbox" name="Languages[]" value="C++"/>C++<br>
+            <input type="checkbox" name="Languages[]" value="Java"/>Java<br>
+            <input type="checkbox" name="Languages[]" value="Javascript"/>Javascript<br>
+            <p>How Many Months you want to participate in our intership program?</p>
+
+            <select name="duration">
+
+                <option value="3 Months">3 Months</option>
+                <option value="6 Months">6 Months</option>
+                <option value="9 Months">9 Months</option>
+                <option value="1 year">1 Year</option>
+
+            </select>
+
+            <p>Upload Your Resume:</p>
+            <input type="file" name="resume" accept=".pdf,.doc,.docx"/>
+
+            <p></p>
+
+            <!--<a href="secondwebpage.html">-->
+            <input type="submit" value="submit"/>
+        </form>
+    </body>
+</html>
